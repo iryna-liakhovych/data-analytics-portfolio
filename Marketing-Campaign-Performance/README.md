@@ -1,4 +1,5 @@
 # Marketing Campaign Performance Analysis
+![Marketing Campaign Performance Dashboard](dashboard.png)
 
 ## Project Overview
 An interactive Tableau dashboard designed to analyze and evaluate the performance of advertising campaigns across Facebook Ads and Google Ads.
