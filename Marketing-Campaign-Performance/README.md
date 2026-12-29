@@ -42,4 +42,4 @@ The dashboard helps explore advertising costs, campaign results, lead generation
 - `Marketing_Campaign_Performance.twbx` – Tableau packaged workbook.
 
 ## Author
-Data Analytics Portfolio Project
+Iryna Liakhovych
